@@ -20,7 +20,7 @@ Senior PHP / Symfony Engineer · React Native / Expo Engineer · Founding Engine
 | **[QRlfy](https://www.qrlfy.com)** | Branded QR code generator. Its QArt solver (Gaussian elimination over GF(2)) reshapes the QR's own modules so the dots draw your logo and the code still scans: 196 of 196 brands pass every decode test. | Next.js, TypeScript, algorithms, AWS Amplify |
 | **[Brainrot](https://botjaeger.github.io/brainrot/)** | Browser extension that auto-advances YouTube Shorts, Reels and TikTok. Published on the [Chrome Web Store](https://chromewebstore.google.com/detail/brainrot-auto-scroll-for/epnminblfookppcemedaonmnanembgik) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/brainrot-auto-scroll/). | TypeScript, WebExtensions |
 | **[Lurk](https://github.com/botjaeger/lurk)** | Open-source extension for Chrome, Firefox and Safari that hides read receipts, story views and typing indicators. No servers, nothing collected. | JavaScript, WebExtensions |
-| **Patak** | Split-bill collection app: the host shares one link, each friend sees their share and pays over GCash, Maya or bank QR, then uploads proof for the host to approve. | Next.js 16, React 19, TypeScript, Supabase (Postgres, RLS), Tailwind 4, Netlify |
+| **[Patak](https://patak2x.netlify.app/)** | Split-bill collection app: the host shares one link, each friend sees their share and pays over GCash, Maya or bank QR, then uploads proof for the host to approve. | Next.js 16, React 19, TypeScript, Supabase (Postgres, RLS), Tailwind 4, Netlify |
 | **[Rift](https://github.com/botjaeger/rift)** | GPU-accelerated terminal for macOS and Linux that turns every command into a block you can select, search, bookmark and re-run. 59 releases. | Rust, wgpu, GPU rendering |
 | **[Heron](https://github.com/botjaeger/heron)** | Menu bar system monitor for macOS on Apple silicon: CPU, GPU, memory, temperatures, fans, battery and AI plan limits, with alerts. | Swift 6, SwiftUI, macOS |
 
@@ -60,5 +60,5 @@ immediately, remote, full-time / contract / freelance.
 Core skills: TypeScript, React, Next.js, React Native, Expo, PHP, Symfony, API Platform, Node.js,
 PostgreSQL, MySQL, Supabase, Prisma, AWS, Docker, CI/CD, Rust, Swift, Playwright, Vitest.
 Shipped products: Ceremo (useceremo.com), Pyeak (pyeak.com), QRlfy (qrlfy.com), Rift terminal,
-Heron macOS app, Brainrot and Lurk browser extensions, Patak split-bill app.
+Heron macOS app, Brainrot and Lurk browser extensions, Patak split-bill app (patak2x.netlify.app).
 -->
